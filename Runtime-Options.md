@@ -1,4 +1,3 @@
-# Runtime Options
 The ```ospokemon``` executable acknowledges many runtime options. You can set the game server port, mail server location, database connection, account password salt, and stuff like that. For a full list, see ```settings.example.txt``` or run ```$ ospokemon -h```.
 
 Runtime options can be declared through command line flags or using a settings file.
