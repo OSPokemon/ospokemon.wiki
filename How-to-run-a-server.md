@@ -1,7 +1,18 @@
-You will need to build/install the program. [Click here for more information about installing golang](https://golang.org/dl/)
+There are no binaries available. You will need to build+install the program. [Click here for more information about installing golang](https://golang.org/dl/)
 
-# Runtime options
+# Installation
 
-By default, `ospokemon` will use local paths for a database connection and web pages. That is to say it looks for a SQLite database (`ospokemon.db`) in the current working directory, as well as `www` folder for it's web pages.
+You can get the binary using go get ```go get ospokemon.com/ospokemon```
 
-Runtime options are listed in `settings.example.txt` with default values. `ospokemon` will load a local `settings.txt` file if one is available. The binary may also be called using command line flags for any option defined in the settings file.
+You can also git this repository, and run the go builder/installer yourself like this  
+```
+git clone github.com/ospokemon/ospokemon
+cd ospokemon/ospokemon
+go build
+```
+
+# Running a server
+
+The binary supports several runtime options. For a detailed list, run ```ospokemon -h```
+
+If a ```settings.txt``` file is available in the current working directory, it will be parsed for options. An example settings file (which shows the default values) is available at ```ospokemon/settings.example.txt```
